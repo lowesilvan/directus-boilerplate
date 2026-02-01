@@ -1,4 +1,4 @@
-FROM directus/directus:11.11.0
+FROM directus/directus:11.14.1
 
 MAINTAINER Lowe Mbonda
 
